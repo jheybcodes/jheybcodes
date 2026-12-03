@@ -11,7 +11,7 @@ I build applications using React Native and games using Unity
 
 ![My Skills](https://skillicons.dev/icons?i=js,html,css,react,cs,kali,unity,typescript,bash)
 
-<img src="github-user.contribution.svg" width="100%" alt="contributions">
+![contributions](github-user-contribution.svg)
    
 ## Links
 <a href=""><img src="https://img.shields.io/badge/discord-%23FFFFFF?style=for-the-badge&logo=discord&logoColor=%235865F2"/><a/>
