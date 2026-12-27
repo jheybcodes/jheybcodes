@@ -1,6 +1,6 @@
   # **Welcome to my profile** ^^
 <p align="center">
-  <img src="Reze.gif" width="100%" alt="banner">
+  <img src="kana.jpg" width="100%" alt="banner">
 </p>
 
 # My Workspace ☕
